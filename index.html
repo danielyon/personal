@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniel Yon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --text: #1a1a18;
+      --muted: #6b6b67;
+      --border: #e0ddd6;
+      --bg: #faf9f6;
+      --accent: #2c4a3e;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 80px 24px 60px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 560px;
+    }
+
+    /* Headshot */
+    .headshot-wrap {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      overflow: hidden;
+      margin-bottom: 32px;
+      border: 1px solid var(--border);
+      background: #e8e5de;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .headshot-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .headshot-placeholder {
+      font-family: 'EB Garamond', serif;
+      font-size: 36px;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+    }
+
+    /* Name & title */
+    h1 {
+      font-family: 'EB Garamond', serif;
+      font-weight: 400;
+      font-size: 2rem;
+      letter-spacing: 0.01em;
+      margin-bottom: 6px;
+    }
+
+    .role {
+      font-size: 0.875rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+    }
+
+    /* Bio */
+    .bio {
+      font-size: 1rem;
+      line-height: 1.75;
+      color: #3a3a38;
+      margin-bottom: 48px;
+      font-family: 'EB Garamond', serif;
+      font-size: 1.125rem;
+    }
+
+    /* Divider */
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin-bottom: 36px;
+    }
+
+    /* Links section */
+    .links-label {
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .link-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border);
+      text-decoration: none;
+      color: var(--text);
+      transition: color 0.15s;
+    }
+
+    .link-item:first-child {
+      border-top: 1px solid var(--border);
+    }
+
+    .link-item:hover { color: var(--accent); }
+    .link-item:hover .arrow { transform: translateX(3px); }
+
+    .link-name {
+      font-size: 0.9375rem;
+    }
+
+    .arrow {
+      font-size: 1rem;
+      color: var(--muted);
+      transition: transform 0.15s;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 60px;
+      font-size: 0.75rem;
+      color: var(--muted);
+      letter-spacing: 0.03em;
+    }
+
+    @media (max-width: 480px) {
+      body { padding: 48px 20px 40px; }
+      h1 { font-size: 1.75rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="headshot-wrap">
+      <!-- Replace the line below with: <img src="headshot.jpg" alt="Daniel Yon" /> -->
+      <img src="DY_Face_Small.png" alt="Daniel Yon" />
+    </div>
+
+    <h1>Daniel Yon</h1>
+    <p class="role">Psychologist, Neuroscientist &amp; Author</p>
+
+    <p class="bio">
+
+      I study how your brain perceives the world, other people and itself.<br><br> I am Director of the Uncertainty Lab at Birkbeck, University of London. I have been a Visiting Fellow of the Institute for Advanced Study, Paris and All Souls College, University of Oxford</a>. <br><br> I was awarded the EPS Prize from the Experimental Psychology Society, the Janet Taylor Spence Award by the Association for Psychological Science, named a Rising Star by the Cognitive Neuroscience Society, and awarded a Mid-Career Fellowship by the British Academy. <br><br>My first popular science book - "A Trick of the Mind: How the Brain Invents Your Reality"- was published by Penguin in 2025.
+    </p>
+
+    <hr />
+
+    <p class="links-label">Links</p>
+    <div class="links">
+      <a class="link-item" href="https://www.penguin.co.uk/authors/292654/daniel-yon" target="_blank" rel="noopener">
+        <span class="link-name">Books</span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="link-item" href="https://psyc.bbk.ac.uk/uncertainty/" target="_blank" rel="noopener">
+        <span class="link-name">The Uncertainty Lab</span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="link-item" href="https://psyc.bbk.ac.uk/uncertainty/publications/" target="_blank" rel="noopener">
+        <span class="link-name">Publications</span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="link-item" href="https://www.linkedin.com/in/daniel-yon-03957063/" target="_blank" rel="noopener">
+        <span class="link-name">LinkedIn</span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="link-item" href="https://bsky.app/profile/danieljamesyon.bsky.social" target="_blank" rel="noopener">
+        <span class="link-name">BlueSky</span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="link-item" href="mailto:d.yon@bbk.ac.uk">
+        <span class="link-name">Email</span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+
+  </div>
+
+  <footer>© 2026 Daniel Yon - Photo Credit: Brian Rankin</footer>
+</body>
+</html>
